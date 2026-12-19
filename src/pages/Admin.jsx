@@ -1,4 +1,4 @@
-import { useUser, Show, SignIn, UserButton } from '@clerk/react'
+import { useUser, Show, UserButton } from '@clerk/react'
 
 function Admin() {
 
@@ -10,7 +10,7 @@ function Admin() {
     <main className="app">
       <Show when="signed-out">
         <div className="flex items-center justify-center m-32">
-          <SignIn />
+          <p>Sign-in is currently unavailable.</p>
         </div>
       </Show>
       <Show when="signed-in">

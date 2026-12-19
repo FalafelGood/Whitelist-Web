@@ -15,16 +15,6 @@ if (!CLERK_PUBLISHABLE_KEY) {
   throw new Error('Clerk key is not configured');
 }
 
-const clerkLocalization = {
-  formButtonPrimary: 'Continue',
-  signIn: {
-    start: {
-      title: 'Admin Login',
-      subtitle: 'Unlimited power!!',
-    },
-  },
-}
-
 import Navbar from './components/Navbar.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
@@ -42,7 +32,7 @@ const queryClient = new QueryClient();
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <ClerkProvider publishableKey={CLERK_PUBLISHABLE_KEY} localization={clerkLocalization}>
+      <ClerkProvider publishableKey={CLERK_PUBLISHABLE_KEY}>
         <Router>
           <div className="flex flex-col">
             <Navbar />
